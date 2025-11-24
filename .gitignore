@@ -1,0 +1,32 @@
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+objs-out/
+
+# Zig
+.zig-cache/
+zig-out/
+/release/
+/debug/
+/build/
+/build-*/
+/docgen_tmp/
+
+
+# CMAKE
+cmake-build*
+build*
+
+node_modules/
+src/dist-web/
+
+lib/*.a
+lib/*.so
